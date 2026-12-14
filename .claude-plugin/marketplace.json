@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "vptf-tools",
+  "description": "Internal Veeva instructor tools for the Vault Platform Technical Foundations (VPTF) course.",
+  "owner": {
+    "name": "Ranjith Ramachandran"
+  },
+  "plugins": [
+    {
+      "name": "vptf-grading",
+      "version": "0.1.0",
+      "description": "Grade the VPTF capstone project against each student's training vault and produce a colour-coded Excel + CSV report.",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/RK-cRepo/vptf-plugins/releases/download/v0.1.0/vptf-grading-0.1.0.zip",
+        "sha256": "25674c6a497b13ae25de73012baff527dc885208b20f9ed9ede54524d9914c4b"
+      }
+    }
+  ]
+}

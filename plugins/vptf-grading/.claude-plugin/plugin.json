@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "vptf-grading",
+  "version": "0.1.0",
+  "description": "Grades the VPTF capstone: logs into each student's training vault and checks all 9 capstone lessons (17 checks), producing a colour-coded Excel + CSV report.",
+  "author": {
+    "name": "Ranjith Ramachandran"
+  },
+  "keywords": ["veeva", "vault", "vptf", "capstone", "grading", "training"]
+}

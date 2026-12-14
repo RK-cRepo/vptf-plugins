@@ -1,0 +1,21 @@
+# The original standalone python tool - kept locally for reference only,
+# it's already its own separate git repo (github.com/habitcoach/VPTF-Grading)
+# and is not part of this plugin repo.
+/Grading/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor/IDE cruft
+.vs/
+.vscode/
+
+# Just in case anything is ever run locally next to the scripts instead of
+# through CLAUDE_PLUGIN_DATA - these must never land in git.
+credentials.json
+students.json
+Results/
+
+# Release build output (uploaded to Azure, not committed)
+/dist/
